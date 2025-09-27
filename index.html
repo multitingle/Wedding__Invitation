@@ -3,45 +3,1047 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ashok ❤️ Harini Invitation</title>
+  <title>Ashok Kumar ❤️ SK Harini - Wedding Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;600;700&family=Alex+Brush&display=swap" rel="stylesheet">
   <style>
-    body {
+    * {
       margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
-      background-color: #000;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+      animation: backgroundShift 10s ease-in-out infinite;
     }
-    img {
-      max-width: 100%;
-      max-height: 100%;
+
+    @keyframes backgroundShift {
+      0%, 100% { background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%); }
+      25% { background: linear-gradient(135deg, #f093fb 0%, #f5576c 50%, #4facfe 100%); }
+      50% { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 50%, #667eea 100%); }
+      75% { background: linear-gradient(135deg, #fa709a 0%, #fee140 50%, #f093fb 100%); }
+    }
+
+    /* Animated background particles */
+    .particle {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      animation: particleFloat 15s linear infinite;
+      pointer-events: none;
+    }
+
+    .particle:nth-child(1) { width: 4px; height: 4px; left: 10%; animation-delay: 0s; }
+    .particle:nth-child(2) { width: 6px; height: 6px; left: 20%; animation-delay: 2s; }
+    .particle:nth-child(3) { width: 3px; height: 3px; left: 30%; animation-delay: 4s; }
+    .particle:nth-child(4) { width: 5px; height: 5px; left: 40%; animation-delay: 6s; }
+    .particle:nth-child(5) { width: 4px; height: 4px; left: 50%; animation-delay: 8s; }
+    .particle:nth-child(6) { width: 7px; height: 7px; left: 60%; animation-delay: 10s; }
+    .particle:nth-child(7) { width: 3px; height: 3px; left: 70%; animation-delay: 12s; }
+    .particle:nth-child(8) { width: 5px; height: 5px; left: 80%; animation-delay: 14s; }
+    .particle:nth-child(9) { width: 4px; height: 4px; left: 90%; animation-delay: 16s; }
+
+    @keyframes particleFloat {
+      0% { transform: translateY(100vh) translateX(0px) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateY(-100px) translateX(100px) rotate(360deg); opacity: 0; }
+    }
+
+    /* Floating decorative elements */
+    .decoration {
+      position: absolute;
+      color: rgba(255, 255, 255, 0.15);
+      font-size: 28px;
+      animation: float 12s ease-in-out infinite;
+      pointer-events: none;
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    }
+
+    .decoration:nth-child(1) { left: 5%; animation-delay: 0s; }
+    .decoration:nth-child(2) { left: 15%; animation-delay: 1.5s; }
+    .decoration:nth-child(3) { left: 25%; animation-delay: 3s; }
+    .decoration:nth-child(4) { left: 35%; animation-delay: 4.5s; }
+    .decoration:nth-child(5) { left: 45%; animation-delay: 6s; }
+    .decoration:nth-child(6) { left: 55%; animation-delay: 7.5s; }
+    .decoration:nth-child(7) { left: 65%; animation-delay: 9s; }
+    .decoration:nth-child(8) { left: 75%; animation-delay: 10.5s; }
+    .decoration:nth-child(9) { left: 85%; animation-delay: 12s; }
+    .decoration:nth-child(10) { left: 95%; animation-delay: 13.5s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(100vh) rotate(0deg) scale(1); opacity: 0; }
+      10% { opacity: 0.4; }
+      50% { transform: translateY(-30vh) rotate(180deg) scale(1.2); }
+      90% { opacity: 0.4; }
+    }
+
+    .invitation-container {
+      position: relative;
+      max-width: 850px;
+      width: 100%;
+      background: linear-gradient(145deg, #ffffff 0%, #f8f9ff 100%);
+      border-radius: 25px;
+      box-shadow: 
+        0 40px 80px rgba(0,0,0,0.15),
+        0 0 0 1px rgba(255,255,255,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.2);
+      overflow: hidden;
+      z-index: 10;
+      transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      backdrop-filter: blur(10px);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .invitation-container:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 
+        0 60px 120px rgba(0,0,0,0.2),
+        0 0 0 1px rgba(255,255,255,0.2),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+    }
+
+    .invitation-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, 
+        rgba(255,255,255,0.1) 0%, 
+        transparent 50%, 
+        rgba(255,255,255,0.1) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .page {
+      padding: 70px 50px;
+      min-height: 650px;
+      display: none;
+      animation: pageSlideIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      z-index: 2;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    @keyframes pageSlideIn {
+      0% { 
+        opacity: 0; 
+        transform: translateX(50px) scale(0.95); 
+        filter: blur(5px);
+      }
+      50% {
+        opacity: 0.7;
+        transform: translateX(10px) scale(0.98);
+        filter: blur(2px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateX(0) scale(1); 
+        filter: blur(0);
+      }
+    }
+
+    /* Cover Page Styles */
+    .cover-page {
+      text-align: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover-page::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255,255,255,0.05) 0%, transparent 50%);
+      animation: shimmer 3s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .cover-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .ornamental-border {
+      border: 3px solid rgba(255, 255, 255, 0.4);
+      border-radius: 20px;
+      padding: 50px 40px;
+      margin: 30px 0;
+      position: relative;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.2),
+        0 8px 32px rgba(0,0,0,0.1);
+      animation: borderGlow 4s ease-in-out infinite;
+    }
+
+    @keyframes borderGlow {
+      0%, 100% { 
+        border-color: rgba(255, 255, 255, 0.4);
+        box-shadow: 
+          inset 0 1px 0 rgba(255,255,255,0.2),
+          0 8px 32px rgba(0,0,0,0.1);
+      }
+      50% { 
+        border-color: rgba(255, 255, 255, 0.7);
+        box-shadow: 
+          inset 0 1px 0 rgba(255,255,255,0.3),
+          0 8px 32px rgba(0,0,0,0.2),
+          0 0 20px rgba(255,255,255,0.1);
+      }
+    }
+
+    .ornamental-border::before,
+    .ornamental-border::after {
+      content: '❦';
+      position: absolute;
+      font-size: 32px;
+      color: rgba(255, 255, 255, 0.8);
+      text-shadow: 0 0 20px rgba(255,255,255,0.5);
+      animation: ornamentPulse 2s ease-in-out infinite;
+    }
+
+    .ornamental-border::before {
+      top: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation-delay: 0s;
+    }
+
+    .ornamental-border::after {
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation-delay: 1s;
+    }
+
+    @keyframes ornamentPulse {
+      0%, 100% { 
+        transform: translateX(-50%) scale(1);
+        opacity: 0.8;
+      }
+      50% { 
+        transform: translateX(-50%) scale(1.2);
+        opacity: 1;
+      }
+    }
+
+    .main-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4rem;
+      margin-bottom: 25px;
+      text-shadow: 
+        2px 2px 4px rgba(0,0,0,0.3),
+        0 0 20px rgba(255,255,255,0.3);
+      animation: titleEntrance 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      background: linear-gradient(45deg, #fff, #f0f8ff, #fff);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: titleEntrance 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                 titleShimmer 3s ease-in-out infinite 1.5s;
+    }
+
+    @keyframes titleEntrance {
+      0% { 
+        opacity: 0; 
+        transform: translateY(-50px) scale(0.8);
+        filter: blur(10px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes titleShimmer {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .subtitle {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      margin-bottom: 35px;
+      opacity: 0.95;
+      animation: subtitleFloat 1.5s ease-out 0.5s both;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    @keyframes subtitleFloat {
+      0% { 
+        opacity: 0; 
+        transform: translateY(30px) rotate(-2deg);
+      }
+      100% { 
+        opacity: 0.95; 
+        transform: translateY(0) rotate(0deg);
+      }
+    }
+
+    .couple-names {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin: 40px 0;
+      letter-spacing: 3px;
+      animation: coupleNamesEntrance 1.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.8s both;
+      text-shadow: 
+        2px 2px 4px rgba(0,0,0,0.3),
+        0 0 15px rgba(255,255,255,0.2);
+    }
+
+    @keyframes coupleNamesEntrance {
+      0% { 
+        opacity: 0; 
+        transform: scale(0.5) rotateY(90deg);
+        filter: blur(5px);
+      }
+      50% {
+        opacity: 0.7;
+        transform: scale(1.1) rotateY(45deg);
+        filter: blur(2px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: scale(1) rotateY(0deg);
+        filter: blur(0);
+      }
+    }
+
+    .heart-symbol {
+      color: #FF69B4;
+      font-size: 2.5rem;
+      margin: 0 25px;
+      animation: heartDance 2.5s ease-in-out infinite;
+      text-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+      display: inline-block;
+    }
+
+    @keyframes heartDance {
+      0%, 100% { 
+        transform: scale(1) rotate(0deg);
+        color: #FF69B4;
+      }
+      25% { 
+        transform: scale(1.2) rotate(-5deg);
+        color: #FF1493;
+      }
+      50% { 
+        transform: scale(1.3) rotate(0deg);
+        color: #FF69B4;
+      }
+      75% { 
+        transform: scale(1.2) rotate(5deg);
+        color: #FF1493;
+      }
+    }
+
+    /* Details Page Styles */
+    .details-page {
+      background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 50%, #f0f8ff 100%);
+      color: #2c3e50;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .details-page::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 10% 20%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 90% 80%, rgba(240, 147, 251, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(118, 75, 162, 0.05) 0%, transparent 50%);
+      animation: detailsShimmer 6s ease-in-out infinite;
+    }
+
+    @keyframes detailsShimmer {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .invitation-header {
+      text-align: center;
+      margin-bottom: 40px;
+      border-bottom: 2px solid #D2691E;
+      padding-bottom: 20px;
+    }
+
+    .invitation-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.8rem;
+      color: #8B4513;
+      margin-bottom: 10px;
+    }
+
+    .invitation-subtitle {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.4rem;
+      color: #A0522D;
+    }
+
+    .content-section {
+      margin: 35px 0;
+      padding: 25px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 15px;
+      border-left: 5px solid #667eea;
+      box-shadow: 
+        0 8px 32px rgba(0,0,0,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .content-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, 
+        rgba(102, 126, 234, 0.05) 0%, 
+        transparent 50%, 
+        rgba(240, 147, 251, 0.05) 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .content-section:hover {
+      transform: translateY(-5px);
+      box-shadow: 
+        0 15px 40px rgba(0,0,0,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+      border-left-color: #f093fb;
+    }
+
+    .content-section:hover::before {
+      opacity: 1;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #667eea;
+      margin-bottom: 20px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      animation: titleSlideIn 0.8s ease-out;
+    }
+
+    @keyframes titleSlideIn {
+      0% { 
+        opacity: 0; 
+        transform: translateX(-30px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateX(0);
+      }
+    }
+
+    .family-info {
+      text-align: center;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      position: relative;
+      z-index: 2;
+      animation: contentFadeIn 1s ease-out 0.3s both;
+    }
+
+    @keyframes contentFadeIn {
+      0% { 
+        opacity: 0; 
+        transform: translateY(20px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateY(0);
+      }
+    }
+
+    .bride-groom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 40px 0;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 20px;
+      box-shadow: 
+        0 10px 40px rgba(0,0,0,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: all 0.5s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bride-groom::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, 
+        rgba(102, 126, 234, 0.1) 0%, 
+        transparent 50%, 
+        rgba(240, 147, 251, 0.1) 100%);
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .bride-groom:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 
+        0 20px 60px rgba(0,0,0,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.4);
+    }
+
+    .bride-groom:hover::before {
+      opacity: 1;
+    }
+
+    .person-info {
+      text-align: center;
+      flex: 1;
+      position: relative;
+      z-index: 2;
+      animation: personSlideIn 1s ease-out;
+    }
+
+    .person-info:nth-child(1) { animation-delay: 0.2s; }
+    .person-info:nth-child(2) { animation-delay: 0.4s; }
+
+    @keyframes personSlideIn {
+      0% { 
+        opacity: 0; 
+        transform: translateY(30px) scale(0.9);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .person-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #667eea;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .person-name:hover {
+      color: #f093fb;
+      transform: scale(1.05);
+    }
+
+    .person-details {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #2c3e50;
+      transition: all 0.3s ease;
+    }
+
+    .person-details:hover {
+      color: #667eea;
+    }
+
+    .wedding-details {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 20px;
+      margin: 40px 0;
+      box-shadow: 
+        0 15px 50px rgba(0,0,0,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+      backdrop-filter: blur(20px);
+      border: 2px solid rgba(255,255,255,0.3);
+      transition: all 0.6s ease;
+      position: relative;
+      overflow: hidden;
+      animation: weddingDetailsEntrance 1.2s ease-out 0.6s both;
+    }
+
+    @keyframes weddingDetailsEntrance {
+      0% { 
+        opacity: 0; 
+        transform: translateY(40px) scale(0.95);
+        filter: blur(5px);
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    .wedding-details::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, 
+        rgba(102, 126, 234, 0.1) 0%, 
+        transparent 50%, 
+        rgba(240, 147, 251, 0.1) 100%);
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    .wedding-details:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 
+        0 25px 70px rgba(0,0,0,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.4);
+    }
+
+    .wedding-details:hover::before {
+      opacity: 1;
+    }
+
+    .date-time {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem;
+      font-weight: 600;
+      color: #667eea;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .date-time:hover {
+      color: #f093fb;
+      transform: scale(1.05);
+    }
+
+    .venue-info {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #2c3e50;
+      position: relative;
+      z-index: 2;
+    }
+
+    .venue-name {
+      font-weight: 600;
+      color: #667eea;
+      margin-bottom: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .venue-name:hover {
+      color: #f093fb;
+      transform: scale(1.05);
+    }
+
+    .venue-address {
+      font-style: italic;
+      color: #34495e;
+      transition: all 0.3s ease;
+    }
+
+    .venue-address:hover {
+      color: #667eea;
+    }
+
+    /* Navigation */
+    .navigation {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 15px;
+      z-index: 20;
+    }
+
+    .nav-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: rgba(102, 126, 234, 0.3);
       cursor: pointer;
-      border-radius: 12px;
-      box-shadow: 0 0 20px rgba(0,0,0,0.6);
-      transition: transform 0.3s ease-in-out;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     }
-    img:hover {
-      transform: scale(1.02);
+
+    .nav-dot:hover {
+      background: rgba(102, 126, 234, 0.6);
+      transform: scale(1.2);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    }
+
+    .nav-dot.active {
+      background: linear-gradient(45deg, #667eea, #f093fb);
+      transform: scale(1.4);
+      box-shadow: 
+        0 4px 15px rgba(102, 126, 234, 0.4),
+        0 0 20px rgba(240, 147, 251, 0.3);
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { 
+        box-shadow: 
+          0 4px 15px rgba(102, 126, 234, 0.4),
+          0 0 20px rgba(240, 147, 251, 0.3);
+      }
+      50% { 
+        box-shadow: 
+          0 6px 20px rgba(102, 126, 234, 0.6),
+          0 0 30px rgba(240, 147, 251, 0.5);
+      }
+    }
+
+    .click-instruction {
+      position: absolute;
+      bottom: 70px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: rgba(102, 126, 234, 0.8);
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.2rem;
+      animation: instructionFloat 3s ease-in-out infinite;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      background: rgba(255, 255, 255, 0.1);
+      padding: 8px 16px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    @keyframes instructionFloat {
+      0%, 100% { 
+        opacity: 0.8; 
+        transform: translateX(-50%) translateY(0px);
+      }
+      50% { 
+        opacity: 1; 
+        transform: translateX(-50%) translateY(-5px);
+      }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 768px) {
+      .invitation-container {
+        margin: 10px;
+        border-radius: 15px;
+      }
+      
+      .page {
+        padding: 40px 20px;
+        min-height: 500px;
+      }
+      
+      .main-title {
+        font-size: 2.8rem;
+      }
+      
+      .couple-names {
+        font-size: 1.8rem;
+      }
+      
+      .bride-groom {
+        flex-direction: column;
+        gap: 20px;
+      }
+      
+      .person-name {
+        font-size: 1.5rem;
+      }
+      
+      .date-time {
+        font-size: 1.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .main-title {
+        font-size: 2.2rem;
+      }
+      
+      .couple-names {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+      }
+      
+      .heart-symbol {
+        font-size: 1.5rem;
+        margin: 0 10px;
+      }
+      
+      .ornamental-border {
+        padding: 30px 20px;
+      }
     }
   </style>
 </head>
-<body>
-  <img id="inviteImage" src="cover.jpg" alt="Invitation">
+  <body>
+  <!-- Animated background particles -->
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+
+  <!-- Floating decorative elements -->
+  <div class="decoration">❦</div>
+  <div class="decoration">❧</div>
+  <div class="decoration">❦</div>
+  <div class="decoration">❧</div>
+  <div class="decoration">❦</div>
+  <div class="decoration">❧</div>
+  <div class="decoration">❦</div>
+  <div class="decoration">❧</div>
+  <div class="decoration">❦</div>
+  <div class="decoration">❧</div>
+
+  <div class="invitation-container">
+    <!-- Cover Page -->
+    <div class="page cover-page active" id="coverPage">
+      <div class="cover-content">
+        <div class="ornamental-border">
+          <h1 class="main-title">Wedding Invitation</h1>
+          <p class="subtitle">Together with their families</p>
+          
+          <div class="couple-names">
+            Ashok Kumar<span class="heart-symbol">❤️</span>SK Harini
+          </div>
+          
+          <p class="subtitle">Request the pleasure of your company</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Details Page -->
+    <div class="page details-page" id="detailsPage">
+      <div class="invitation-header">
+        <h2 class="invitation-title">Wedding Reception</h2>
+        <p class="invitation-subtitle">Ashok Kumar ❤️ SK Harini</p>
+      </div>
+
+      <div class="content-section">
+        <h3 class="section-title">Parents of the Bride</h3>
+        <div class="family-info">
+          <p><strong>Mr. S. Krishnamurthy (Late)</strong><br>
+          Sr. Foreman, NLCIL & Sri Elango Driving School</p>
+          <p><strong>&</strong></p>
+          <p><strong>Mrs. V. Sheela</strong></p>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h3 class="section-title">Parents of the Groom</h3>
+        <div class="family-info">
+          <p><strong>Slo. Mr. A. Kathirvel, (Rtd. NLCIL) & Mrs. Radhamani</strong></p>
+        </div>
+      </div>
+
+      <div class="bride-groom">
+        <div class="person-info">
+          <div class="person-name">SK Harini</div>
+          <div class="person-details">
+            B.E., M.B.A.,<br>
+            Advertising Operation in Comcast,<br>
+            Chennai.
+          </div>
+        </div>
+        
+        <div class="person-info">
+          <div class="person-name">Ashok Kumar</div>
+          <div class="person-details">
+            B.E., M.S., Project Management<br>
+            The Information Management Group,<br>
+            Sydney, Australia.
+          </div>
+        </div>
+      </div>
+
+      <div class="wedding-details">
+        <h3 class="section-title">Reception</h3>
+        <div class="date-time">SATURDAY 25 OCTOBER 2025</div>
+        <div class="date-time">from 6.00 p.m. onwards</div>
+        
+        <div class="venue-info">
+          <div class="venue-name">Venue</div>
+          <div class="venue-name">Devi Mahal A/C, Keelakollai.</div>
+          <div class="venue-address">
+            Chennai to Kumbakonam Main Road<br>
+            (near Neyveli Arch Gate)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="click-instruction">Click to view invitation details</p>
+    
+    <div class="navigation">
+      <div class="nav-dot active" id="dot1"></div>
+      <div class="nav-dot" id="dot2"></div>
+    </div>
+  </div>
 
   <script>
-    const inviteImage = document.getElementById("inviteImage");
+    const coverPage = document.getElementById("coverPage");
+    const detailsPage = document.getElementById("detailsPage");
+    const dot1 = document.getElementById("dot1");
+    const dot2 = document.getElementById("dot2");
+    const container = document.querySelector(".invitation-container");
     let isCover = true;
 
-    inviteImage.addEventListener("click", () => {
+    function switchPage() {
       if (isCover) {
-        inviteImage.src = "invite.jpg"; // second image
+        coverPage.classList.remove("active");
+        detailsPage.classList.add("active");
+        dot1.classList.remove("active");
+        dot2.classList.add("active");
         isCover = false;
       } else {
-        inviteImage.src = "cover.jpg"; // back to first image
+        detailsPage.classList.remove("active");
+        coverPage.classList.add("active");
+        dot2.classList.remove("active");
+        dot1.classList.add("active");
         isCover = true;
+      }
+    }
+
+    // Click to switch pages
+    container.addEventListener("click", (e) => {
+      if (!e.target.classList.contains("nav-dot")) {
+        switchPage();
+      }
+    });
+
+    // Navigation dots
+    dot1.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!isCover) {
+        switchPage();
+      }
+    });
+
+    dot2.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (isCover) {
+        switchPage();
+      }
+    });
+
+    // Touch support for mobile
+    let touchStartY = 0;
+    let touchEndY = 0;
+
+    container.addEventListener('touchstart', e => {
+      touchStartY = e.changedTouches[0].screenY;
+    });
+
+    container.addEventListener('touchend', e => {
+      touchEndY = e.changedTouches[0].screenY;
+      handleSwipe();
+    });
+
+    function handleSwipe() {
+      const swipeThreshold = 50;
+      const diff = touchStartY - touchEndY;
+      
+      if (Math.abs(diff) > swipeThreshold) {
+        if (diff > 0) {
+          // Swipe up - show details
+          if (isCover) {
+            switchPage();
+          }
+        } else {
+          // Swipe down - show cover
+          if (!isCover) {
+            switchPage();
+          }
+        }
+      }
+    }
+
+    // Keyboard support
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') {
+        e.preventDefault();
+        switchPage();
       }
     });
   </script>
 </body>
 </html>
+
